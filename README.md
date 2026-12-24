@@ -1,5 +1,7 @@
 # UN1CA XV
 
+</p>
+
 <p align="center">
   <img src="assets/branding/un1ca-xv-banner.png" alt="UN1CA XV Banner" width="100%">
 </p><p align="center">
@@ -72,8 +74,8 @@ Special thanks to:
 - Samsung firmware and platform developers.
 - The Galaxy A52s development community.
 - All developers, testers and contributors who help make this project possible.
-- Salvo giangreco & BlackMesa123 [KnoxPatch]
-- 3arthur6 [BluetoothLibraryPatcher]
+- ## Salvo giangreco & BlackMesa123 [KnoxPatch]
+- ## 3arthur6 [BluetoothLibraryPatcher]
 
 ## License
 
