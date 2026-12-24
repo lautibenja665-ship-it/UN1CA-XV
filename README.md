@@ -72,7 +72,7 @@ Special thanks to:
 - Samsung firmware and platform developers.
 - The Galaxy A52s development community.
 - All developers, testers and contributors who help make this project possible.
-- - Salvo Giangreco and BlackMesa123 — [KnoxPatch](https://github.com/salvogiangri/KnoxPatch).
+- Salvo Giangreco and BlackMesa123 — [KnoxPatch](https://github.com/salvogiangri/KnoxPatch).
 - 3arthur6 — [BluetoothLibraryPatcher](https://github.com/3arthur6/BluetoothLibraryPatcher).
 
 ## License
