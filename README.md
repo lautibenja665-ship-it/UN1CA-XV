@@ -1,4 +1,4 @@
-UN1CA XV
+#UN1CA XV
 
 <p align="center">
   <img src="assets/branding/un1ca-xv-banner.png" alt="UN1CA XV Banner" width="100%">
