@@ -6,7 +6,9 @@
   <strong>A community-driven continuation of the UN1CA project.</strong>
   <br>
   Bringing One UI 8.5 and future One UI generations to the Samsung Galaxy A52s 5G.
-</p>---
+</p>
+
+---
 
 # About
 
@@ -29,13 +31,14 @@ UN1CA XV aims to build upon the foundations left by UN1CA and continue exploring
 
 # Device
 
-Component| Target
-Device| Samsung Galaxy A52s 5G
-Model| SM-A528B
-Codename| a52sxq
-SoC| Qualcomm Snapdragon 778G
-Initial target| One UI 8.5
-Android base| Android 16
+| Component | Target |
+|:---|:---|
+| Device | Samsung Galaxy A52s 5G |
+| Model | SM-A528B |
+| Codename | a52sxq |
+| SoC | Qualcomm Snapdragon 778G |
+| Initial target | One UI 8.5 |
+| Android base | Android 16 |
 
 # Development status
 
