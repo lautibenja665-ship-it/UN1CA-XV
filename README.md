@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="assets/branding/un1ca-xv-banner.png"
-       alt="UN1CA XV"
-       width="100%">
-</p>
-
 UN1CA XV
 
 <p align="center">
