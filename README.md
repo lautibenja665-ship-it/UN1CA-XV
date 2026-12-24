@@ -10,7 +10,7 @@
 
 ---
 
-# About
+## About
 
 UN1CA XV is an independent community project inspired by the original UN1CA project, created to continue its spirit of bringing modern Samsung One UI experiences to devices beyond their official software support.
 
@@ -18,7 +18,7 @@ The project initially focuses on the Samsung Galaxy A52s 5G (SM-A528B / a52sxq),
 
 UN1CA XV aims to build upon the foundations left by UN1CA and continue exploring future One UI generations as compatibility allows.
 
-# Project goals
+## Project goals
 
 - Bring One UI 8.5 to the Galaxy A52s 5G.
 - Explore compatibility with future One UI generations.
@@ -29,7 +29,7 @@ UN1CA XV aims to build upon the foundations left by UN1CA and continue exploring
 - Provide a reliable update system and detailed changelogs.
 - Maintain an open and collaborative development environment.
 
-# Device
+## Device
 
 | Component | Target |
 |:---|:---|
@@ -40,7 +40,7 @@ UN1CA XV aims to build upon the foundations left by UN1CA and continue exploring
 | Initial target | One UI 8.5 |
 | Android base | Android 16 |
 
-# Development status
+## Development status
 
 Project status: Planning / Initial development preparation
 
@@ -48,7 +48,7 @@ UN1CA XV is currently in its initial preparation phase. Device adaptation, syste
 
 No stable or publicly validated builds are currently available.
 
-# Project principles
+## Project principles
 
 - Stability first: prioritize a reliable daily experience.
 - Performance: focus on consistent responsiveness rather than peak benchmark scores.
@@ -56,7 +56,7 @@ No stable or publicly validated builds are currently available.
 - Compatibility: respect device-specific hardware and software requirements.
 - Transparency: document changes, known issues and development progress.
 
-# Disclaimer
+## Disclaimer
 
 UN1CA XV is an independent, community-driven project. It is not an official Samsung product and is not affiliated with or endorsed by Samsung Electronics.
 
@@ -64,7 +64,7 @@ It is also not an official continuation or an endorsed release of the original U
 
 Samsung, Galaxy, One UI and related trademarks belong to their respective owners.
 
-# Credits
+## Credits
 
 Special thanks to:
 
@@ -73,6 +73,6 @@ Special thanks to:
 - The Galaxy A52s development community.
 - All developers, testers and contributors who help make this project possible.
 
-# License
+## License
 
 Please refer to "LICENSE" (LICENSE) and "NOTICE.md" (NOTICE.md) for licensing information and third-party acknowledgements.
