@@ -1,7 +1,7 @@
 # UN1CA XV
 
 <p align="center">
-  <img src="assets/branding/un1ca-xv-banner.png" alt="UN1CA XV Banner" width="100%">
+  <img src="assets/branding/un1ca-xv.png" alt="UN1CA XV Banner" width="100%">
 </p><p align="center">
   <strong>A community-driven continuation of the UN1CA project.</strong>
   <br>
